@@ -39,14 +39,19 @@ jobs:
             --manifest .github/.release-manifest.json \
             --plugin-json plugins/elasticsearch/plugin.json \
             --plugin-json plugins/elasticsearch/.claude-plugin/plugin.json \
+            --plugin-json plugins/elasticsearch/.github/plugin/plugin.json \
             --plugin-json plugins/cloud/plugin.json \
             --plugin-json plugins/cloud/.claude-plugin/plugin.json \
+            --plugin-json plugins/cloud/.github/plugin/plugin.json \
             --plugin-json plugins/kibana/plugin.json \
             --plugin-json plugins/kibana/.claude-plugin/plugin.json \
+            --plugin-json plugins/kibana/.github/plugin/plugin.json \
             --plugin-json plugins/observability/plugin.json \
             --plugin-json plugins/observability/.claude-plugin/plugin.json \
+            --plugin-json plugins/observability/.github/plugin/plugin.json \
             --plugin-json plugins/security/plugin.json \
             --plugin-json plugins/security/.claude-plugin/plugin.json \
+            --plugin-json plugins/security/.github/plugin/plugin.json \
             --plugin-json package.json \
             --marketplace-json .claude-plugin/marketplace.json \
             --marketplace-json .github/plugin/marketplace.json)
